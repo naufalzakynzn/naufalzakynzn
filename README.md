@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @naufalzakynzn, a Bachelor of Computer Engineering Universitas Pendidikan Indonesia 
-- 👀 I’m interested in Intelligence devcive & system and appliable algorithms based, Focused on Robotics
+- 👀 I’m interested in Intelligence device & system and applicable algorithms based, Focused on Robotics
 - 📫 You can find me on Insta: @naufal.znur, LinkedIn: Naufal Zaky Nursetya
 
 
