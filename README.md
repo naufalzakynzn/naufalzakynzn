@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @naufalzakynzn, an Undergraduate Student From Universitas Pendidikan Indonesia, Computer Engineering Major 
-- 👀 I’m interested in Artificial Intelligence and also Machine Learning, Focused on Audio Processing
-- 🌱 I’m currently learning on Audio Processing, Artificial Intelligence, and Intelligent Devices
-- 📫 How to reach me, you can find me on Insta: @xyznznxylo, LinkedIn: Naufal Zaky Nursetya
-- 😄 Pronouns: He/Him
+- 👋 Hi, I’m @naufalzakynzn, a Bachelor of Computer Engineering Universitas Pendidikan Indonesia 
+- 👀 I’m interested in Artificial Intelligence, Machine Learning and appliable algorithms based, Focused on Robotics
+- 📫 You can find me on Insta: @naufal.znur, LinkedIn: Naufal Zaky Nursetya
+
 
 <!---
 naufalzakynzn/naufalzakynzn is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
